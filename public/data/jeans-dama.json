@@ -1,0 +1,42 @@
+[
+  {
+    "id": "7192",
+    "nombre": "Braga shorts",
+    "precio": 89.99,
+    "tallas": ["6"],
+    "categoria": "Toreros",
+    "tela": "Rigida",
+    "imagen": "/images/catalogo/7192.jpg",
+    "entrega": "Bajo pedido"
+  },
+  {
+    "id": "016",
+    "nombre": "Enterizo en jeans",
+    "precio": 89.99,
+    "tallas": ["8", "10"],
+    "categoria": "Enterizos",
+    "tela": "Stretch",
+    "imagen": "/images/catalogo/016.jpg",
+    "entrega": "Bajo pedido"
+  },
+  {
+    "id": "019",
+    "nombre": "Enterizo en jeans",
+    "precio": 89.99,
+    "tallas": ["6", "8", "10", "12", "14", "16"],
+    "categoria": "Enterizos",
+    "tela": "Stretch",
+    "imagen": "/images/catalogo/019.jpg",
+    "entrega": "Bajo pedido"
+  },
+  {
+    "id": "020",
+    "nombre": "Enterizo en jeans",
+    "precio": 89.99,
+    "tallas": ["6", "8", "10", "12", "14", "16"],
+    "categoria": "Enterizos",
+    "tela": "Stretch",
+    "imagen": "/images/catalogo/020.jpg",
+    "entrega": "Bajo pedido"
+  }
+]
